@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "708107282510",
+    "project_id": "uth-e71fa",
+    "storage_bucket": "uth-e71fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708107282510:android:e0a66b8c9a52c58180fb1f",
+        "android_client_info": {
+          "package_name": "com.example.uth_todo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjz4uYujw3faxpwaEjVN24Ep-QBpbJfN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
